@@ -10,7 +10,7 @@
 4. 候选确认（必须）— 生成候选 SKILL 草案（名称+流程+校验清单+模板清单+隐私报告+待确认问题），提交使用者，等确认后再继续。
 5. 组装 — 生成完整结构：core/（执行流程+校验清单+模板）、adapters/（trae/claude/cursor/generic）、README.md、LICENSE、VERSION、.gitignore
 6. 校验 — SKILL.md frontmatter：name 为 kebab-case，description 无冒号空格、无尖括号、无引号；无绝对路径、IP、用户名；目录名等于 name。
-7. 同步 — 复制 adapters/trae/SKILL.md 到 ~/.trae-cn/skills/{name}/SKILL.md，复制 core/ 和 assets/。
+7. 同步 — 复制根级 SKILL.md 到 ~/.agents/skills/{name}/（其他客户端用 --target 指到自己的池）SKILL.md，复制 core/ 和 assets/。
 8. 发布（可选）— 如使用者选择发布：git init → add → commit → remote add origin → push -u origin master。
 
 ## 关键约束

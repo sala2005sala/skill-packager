@@ -24,8 +24,8 @@ SKILL_SOURCE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'
 # SKILL 名称（必须与目录名一致）
 SKILL_NAME = 'your-skill-name'
 
-# Trae 全局 SKILL 目录
-TRAE_SKILLS_DIR = os.path.expanduser('~/.trae-cn/skills')
+# 本机加载池（默认 ~/.agents/skills；换客户端改这里）
+SKILLS_DIR = os.path.expanduser('~/.agents/skills')
 
 # 是否发布到 GitHub
 PUSH_TO_GITHUB = False
@@ -41,7 +41,7 @@ COMMIT_MSG = 'v1.0.0: init skill'
 def sync_to_trae():
     """同步到 Trae 全局 SKILL 目录"""
     src = SKILL_SOURCE_DIR
-    dst = os.path.join(TRAE_SKILLS_DIR, SKILL_NAME)
+    dst = os.path.join(SKILLS_DIR, SKILL_NAME)
 
     if os.path.exists(dst):
         shutil.rmtree(dst)

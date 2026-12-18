@@ -1,3 +1,9 @@
+---
+tags:
+  - 类型/技能说明
+  - 状态/定稿
+---
+
 # skill-packager
 
 > 版本：v1.0.1
@@ -43,7 +49,7 @@ skill-packager/
 根级 `SKILL.md` 已提供，整体复制即可：
 
 ```
-~/.trae-cn/skills/skill-packager/
+~/.agents/skills/skill-packager/
 ├── SKILL.md          ← 已随包提供，无需再从 adapters 复制
 ├── core/
 └── assets/
