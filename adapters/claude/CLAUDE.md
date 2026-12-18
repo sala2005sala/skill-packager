@@ -1,3 +1,9 @@
+---
+tags:
+  - 类型/技能说明
+  - 状态/定稿
+---
+
 # Skill Packager — Claude Code 适配
 
 > 将已有项目的规范和流程提炼打包成可复用的多平台 SKILL。

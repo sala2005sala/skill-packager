@@ -1,4 +1,7 @@
 ---
+tags:
+  - 类型/技能入口
+  - 状态/定稿
 name: skill-packager
 description: 将已有项目的规范和流程提炼打包成可复用的多平台SKILL，含8步流程和候选确认环节。Use when the user asks to package a project into a skill, turn project rules into a reusable skill, or create a skill from an existing project. Do not use for creating skills from scratch without a source project.
 ---
