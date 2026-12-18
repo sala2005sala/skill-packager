@@ -1,6 +1,6 @@
 # skill-packager
 
-> 版本：v1.0.0
+> 版本：v1.0.1
 > 将已有项目的规范和流程提炼打包成可复用的多平台 SKILL。
 
 ## 简介
@@ -18,6 +18,7 @@
 
 ```
 skill-packager/
+├── SKILL.md                     ← 根级入口（可直接加载）
 ├── README.md
 ├── LICENSE
 ├── VERSION
@@ -37,17 +38,16 @@ skill-packager/
 
 ## 安装与使用
 
-### Trae
+### Trae / 豆包
 
-1. 复制 `adapters/trae/SKILL.md` 为 Skill 根目录的 `SKILL.md`
-2. 将 `core/` 和 `assets/` 一并放入 Skill 目录
-3. Skill 目录结构：
-   ```
-   ~/.trae-cn/skills/skill-packager/
-   ├── SKILL.md
-   ├── core/
-   └── assets/
-   ```
+根级 `SKILL.md` 已提供，整体复制即可：
+
+```
+~/.trae-cn/skills/skill-packager/
+├── SKILL.md          ← 已随包提供，无需再从 adapters 复制
+├── core/
+└── assets/
+```
 
 ### Claude Code
 
